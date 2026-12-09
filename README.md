@@ -4,9 +4,9 @@
 
 ### AI Product & Agentic Systems Consultant
 
-**[VP, Platform Engineering & CTO](https://www.kenzai.io/team) at Kenzai Intelligence · [Applied AI Trainer](https://outskill.com/) at Outskill**
+**Founder & Principal at [Harshith Ventures](https://www.harshith.vc/) · [Applied AI Trainer](https://outskill.com/) at Outskill · Corporate AI Training & Workshops**
 
-I help founders and teams turn AI strategy into production-ready products, agentic workflows, and systems they can own.
+I help founders and teams turn AI strategy into practical products and agentic workflows, and build the skills to use AI through hands-on corporate training.
 
 [![Forbes Technology Council](https://img.shields.io/badge/Forbes_Technology_Council-Member-111111?style=for-the-badge&logo=forbes&logoColor=white)](https://www.forbes.com/councils/forbestechcouncil/people/harshithvaddiparthy/)
 [![Website](https://img.shields.io/badge/harshith.com-111111?style=for-the-badge&logo=safari&logoColor=white)](https://harshith.com)
@@ -22,13 +22,13 @@ I help founders and teams turn AI strategy into production-ready products, agent
   <tr>
     <td width="50%" valign="top">
       <p>
-        <a href="https://www.kenzai.io/team">
-          <img src="https://www.kenzai.io/brand/kenzai-lockup-primary.svg" alt="Kenzai Intelligence" height="58">
+        <a href="https://www.harshith.vc/">
+          <img src="https://www.harshith.vc/assets/brand/harshith-ventures-lockup-dark.svg" alt="Harshith Ventures" height="62">
         </a>
       </p>
-      <h3>VP, Platform Engineering & CTO</h3>
-      <p>Leading the development of practical AI products, internal platforms, and production-ready workflows for manufacturing and supply-chain teams.</p>
-      <p><a href="https://www.kenzai.io/team">Meet the Kenzai leadership team →</a></p>
+      <h3>Founder &amp; Principal — Harshith Ventures</h3>
+      <p>Building and operating AI ventures, consulting engagements, agent infrastructure, and reusable systems that turn ideas into practical products.</p>
+      <p><a href="https://www.harshith.vc/">Explore Harshith Ventures →</a></p>
     </td>
     <td width="50%" valign="top">
       <p>
@@ -44,13 +44,13 @@ I help founders and teams turn AI strategy into production-ready products, agent
   <tr>
     <td width="50%" valign="top">
       <p>
-        <a href="https://www.harshith.vc/">
-          <img src="https://www.harshith.vc/assets/brand/harshith-ventures-lockup-dark.svg" alt="Harshith Ventures" height="62">
+        <a href="https://harshith.com/consulting">
+          <img src="https://img.shields.io/badge/Corporate_AI_Training-6E1E32?style=for-the-badge" alt="Corporate AI Training" height="32">
         </a>
       </p>
-      <h3>Founder — Harshith Ventures</h3>
-      <p>My holding company for building and operating AI-native ventures, shared agent infrastructure, reusable skills, and durable intellectual property.</p>
-      <p><a href="https://www.harshith.vc/">Explore Harshith Ventures →</a></p>
+      <h3>Corporate AI Training &amp; Workshops</h3>
+      <p>Helping leaders, professionals, and enterprise teams build practical AI fluency through tailored training, live demonstrations, hands-on exercises, and workflows they can apply at work.</p>
+      <p><a href="https://harshith.com/consulting">Explore corporate training and workshops →</a></p>
     </td>
     <td width="50%" valign="top">
       <p>
@@ -70,6 +70,7 @@ I help founders and teams turn AI strategy into production-ready products, agent
 - 🧭 Advise founders and teams on AI product strategy, architecture, and build-vs-buy decisions
 - 🤖 Design and ship AI products, agents, RAG systems, and business-critical automations
 - 🎓 Teach applied AI through professional and enterprise programs at [Outskill](https://outskill.com/)
+- 🏢 Conduct corporate AI training, leadership workshops, and hands-on sessions tailored to a team’s goals and workflows
 - ✍️ Write and speak about AI, agentic systems, and building real products at [harshith.com](https://harshith.com)
 
 My bias is toward systems that work under real constraints: clear ownership, measurable outcomes, sensible guardrails, and a codebase or workflow the team can keep using after handoff.
