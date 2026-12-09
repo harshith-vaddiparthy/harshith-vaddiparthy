@@ -23,7 +23,10 @@ I help founders and teams turn AI strategy into practical products and agentic w
     <td width="50%" valign="top">
       <p>
         <a href="https://www.harshith.vc/">
-          <img src="https://www.harshith.vc/assets/brand/harshith-ventures-lockup-dark.svg" alt="Harshith Ventures" height="62">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="assets/harshith-ventures-white.svg">
+            <img src="assets/harshith-ventures-black.svg" alt="Harshith Ventures" height="62">
+          </picture>
         </a>
       </p>
       <h3>Founder &amp; Principal — Harshith Ventures</h3>
