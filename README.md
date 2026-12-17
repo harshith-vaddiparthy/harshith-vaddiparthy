@@ -2,17 +2,18 @@
 
 # Harshith Vaddiparthy
 
-### AI Product & Agentic Systems Consultant
+### AI Consultant & Product Builder
 
-**Founder & Principal at [Harshith Ventures](https://www.harshith.vc/) · [Applied AI Trainer](https://outskill.com/) at Outskill · Corporate AI Training & Workshops**
+**Principal at [Harshith Ventures](https://harshith.vc/) · [Applied AI Trainer at Outskill](https://www.harshith.com/work/outskill)**
 
-I help founders and teams turn AI strategy into practical products and agentic workflows, and build the skills to use AI through hands-on corporate training.
+I build AI products with founders and help teams decide which workflows to automate. I’m based in Hyderabad, India. I consult remotely and lead in-person AI workshops worldwide. The host covers my travel and accommodation.
+
+[Executive AI workshops](https://www.harshith.com/consulting/executive-ai-workshop) · [Corporate AI training](https://www.harshith.com/consulting/corporate-ai-training) · [Try the workshop exercises](https://www.harshith.com/blog/ai-workshop-exercises-for-business-teams)
 
 [![Forbes Technology Council](https://img.shields.io/badge/Forbes_Technology_Council-Member-111111?style=for-the-badge&logo=forbes&logoColor=white)](https://www.forbes.com/councils/forbestechcouncil/people/harshithvaddiparthy/)
-[![Website](https://img.shields.io/badge/harshith.com-111111?style=for-the-badge&logo=safari&logoColor=white)](https://harshith.com)
-[![Consulting](https://img.shields.io/badge/Work_with_me-6E1E32?style=for-the-badge)](https://harshith.com/consulting)
+[![Website](https://img.shields.io/badge/harshith.com-111111?style=for-the-badge&logo=safari&logoColor=white)](https://www.harshith.com/)
+[![Consulting](https://img.shields.io/badge/Work_with_me-6E1E32?style=for-the-badge)](https://www.harshith.com/consulting)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshith-vaddiparthy/)
-[![X](https://img.shields.io/badge/@harshith-111111?style=for-the-badge&logo=x&logoColor=white)](https://x.com/harshith)
 
 </div>
 
@@ -22,16 +23,16 @@ I help founders and teams turn AI strategy into practical products and agentic w
   <tr>
     <td width="50%" valign="top">
       <p>
-        <a href="https://www.harshith.vc/">
+        <a href="https://harshith.vc/">
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="assets/harshith-ventures-white.svg">
             <img src="assets/harshith-ventures-black.svg" alt="Harshith Ventures" height="62">
           </picture>
         </a>
       </p>
-      <h3>Founder &amp; Principal — Harshith Ventures</h3>
-      <p>Building and operating AI ventures, consulting engagements, agent infrastructure, and reusable systems that turn ideas into practical products.</p>
-      <p><a href="https://www.harshith.vc/">Explore Harshith Ventures →</a></p>
+      <h3>Principal at Harshith Ventures</h3>
+      <p>I build AI products, invest in early-stage companies and help founders decide what to test first.</p>
+      <p><a href="https://harshith.vc/">Explore Harshith Ventures →</a></p>
     </td>
     <td width="50%" valign="top">
       <p>
@@ -41,19 +42,19 @@ I help founders and teams turn AI strategy into practical products and agentic w
       </p>
       <h3>Applied AI Trainer</h3>
       <p>Teaching professionals and enterprise cohorts to build with AI through live workshops, technical demonstrations, implementation resources, and hands-on mentoring.</p>
-      <p><a href="https://harshith.com/work/outskill">See my work with Outskill →</a></p>
+      <p><a href="https://www.harshith.com/work/outskill">See my work with Outskill →</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p>
-        <a href="https://harshith.com/consulting">
+        <a href="https://www.harshith.com/consulting/corporate-ai-training">
           <img src="https://img.shields.io/badge/Corporate_AI_Training-6E1E32?style=for-the-badge" alt="Corporate AI Training" height="32">
         </a>
       </p>
       <h3>Corporate AI Training &amp; Workshops</h3>
-      <p>Helping leaders, professionals, and enterprise teams build practical AI fluency through tailored training, live demonstrations, hands-on exercises, and workflows they can apply at work.</p>
-      <p><a href="https://harshith.com/consulting">Explore corporate training and workshops →</a></p>
+      <p>Leadership teams compare AI proposals and choose a pilot. Finance teams check an invoice against the source and decide whether to approve it.</p>
+      <p><a href="https://www.harshith.com/blog/which-ai-workflow-to-pilot-first">Compare three pilots →</a> · <a href="https://www.harshith.com/consulting/ai-training-for-finance-teams">Finance training →</a></p>
     </td>
     <td width="50%" valign="top">
       <p>
@@ -62,7 +63,7 @@ I help founders and teams turn AI strategy into practical products and agentic w
         </a>
       </p>
       <h3>Writer — The H Letter</h3>
-      <p>One useful AI note every day: short field notes from real consulting, training, workflow, and agent builds.</p>
+      <p>Field notes from my consulting projects, workshops and experiments with AI agents.</p>
       <p><a href="https://www.harshith.com/newsletter">Read and subscribe →</a></p>
     </td>
   </tr>
@@ -74,7 +75,7 @@ I help founders and teams turn AI strategy into practical products and agentic w
 - 🤖 Design and ship AI products, agents, RAG systems, and business-critical automations
 - 🎓 Teach applied AI through professional and enterprise programs at [Outskill](https://outskill.com/)
 - 🏢 Conduct corporate AI training, leadership workshops, and hands-on sessions tailored to a team’s goals and workflows
-- ✍️ Write and speak about AI, agentic systems, and building real products at [harshith.com](https://harshith.com)
+- ✍️ Write and speak about AI, agentic systems, and building real products at [harshith.com](https://www.harshith.com/)
 
 My bias is toward systems that work under real constraints: clear ownership, measurable outcomes, sensible guardrails, and a codebase or workflow the team can keep using after handoff.
 
@@ -140,7 +141,7 @@ My bias is toward systems that work under real constraints: clear ownership, mea
 
 ### The H Letter
 
-**One useful AI note every day** — practical field notes from consulting, training, workflow, and agent builds. No theory dump; just operating calls worth copying.
+I write about what I tried, what failed and how I checked the result. The notes cover AI products, consulting, workshops and agent workflows.
 
 <a href="https://www.harshith.com/newsletter">
   <img src="assets/h-letter.svg" alt="The H Letter" height="64">
@@ -152,8 +153,8 @@ My bias is toward systems that work under real constraints: clear ownership, mea
 
 **19 videos** and **19 podcast episodes** on AI, product building, and entrepreneurship with **370K+ total views**.
 
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://harshith.com/media)
-[![Blog](https://img.shields.io/badge/Blog-harshith.com-111111?style=flat-square&logo=hashnode&logoColor=white)](https://harshith.com/essays)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.harshith.com/media)
+[![Blog](https://img.shields.io/badge/Blog-harshith.com-111111?style=flat-square&logo=hashnode&logoColor=white)](https://www.harshith.com/blog)
 
 ---
 
@@ -167,6 +168,6 @@ If something isn't 10x better, it's probably not worth doing.
 
 ## Work with me
 
-If you are evaluating an AI product, automating an important workflow, or training a team to build with AI, start with the problem—not a tool list.
+For a workshop, share your city and country, preferred dates, group size and one decision or task you want to work through.
 
-**[View consulting services](https://harshith.com/consulting)** · **[See selected work](https://harshith.com/work)** · **[Book a conversation](https://harshith.com/meet)** · **[hi@harshith.com](mailto:hi@harshith.com)**
+**[View consulting services](https://www.harshith.com/consulting)** · **[See selected work](https://www.harshith.com/work)** · **[Book a conversation](https://www.harshith.com/meet)** · **[hi@harshith.com](mailto:hi@harshith.com)**
