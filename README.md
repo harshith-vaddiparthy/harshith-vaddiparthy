@@ -6,11 +6,11 @@
 
 **Principal at [Harshith Ventures](https://harshith.vc/) · [Applied AI Trainer at Outskill](https://www.harshith.com/work/outskill)**
 
-I build AI products with founders and help teams decide which workflows to automate. I’m based in Hyderabad, India. I consult remotely and lead in-person AI workshops worldwide. The host covers my travel and accommodation.
+I build AI products with founders and help teams decide which workflows to automate. I operate from the United States, consult remotely and lead in-person AI workshops worldwide. The host covers my travel and accommodation.
 
 [Executive AI workshops](https://www.harshith.com/consulting/executive-ai-workshop) · [Corporate AI training](https://www.harshith.com/consulting/corporate-ai-training) · [Try the workshop exercises](https://www.harshith.com/blog/ai-workshop-exercises-for-business-teams)
 
-[![Forbes Technology Council](https://img.shields.io/badge/Forbes_Technology_Council-Member-111111?style=for-the-badge&logo=forbes&logoColor=white)](https://www.forbes.com/councils/forbestechcouncil/people/harshithvaddiparthy/)
+[![Forbes Technology Council](https://img.shields.io/badge/Forbes_Technology_Council-Former_Member-111111?style=for-the-badge&logo=forbes&logoColor=white)](https://www.forbes.com/councils/forbestechcouncil/people/harshithvaddiparthy/)
 [![Website](https://img.shields.io/badge/harshith.com-111111?style=for-the-badge&logo=safari&logoColor=white)](https://www.harshith.com/)
 [![Consulting](https://img.shields.io/badge/Work_with_me-6E1E32?style=for-the-badge)](https://www.harshith.com/consulting)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshith-vaddiparthy/)
@@ -85,7 +85,7 @@ My bias is toward systems that work under real constraints: clear ownership, mea
 
 | Publication | Work |
 |-------------|------|
-| **Forbes Technology Council** | [Official member and contributor profile](https://www.forbes.com/councils/forbestechcouncil/people/harshithvaddiparthy/) |
+| **Forbes Technology Council** | [Contributor profile and past membership](https://www.forbes.com/councils/forbestechcouncil/people/harshithvaddiparthy/) |
 | **Forbes** | [Why 95% Of Software Bugs Could Soon Fix Themselves](https://www.forbes.com/councils/forbestechcouncil/2025/10/03/why-95-of-software-bugs-could-soon-fix-themselves-and-what-ctos-need-to-know/) |
 | **Bloomberg Opinion** | [Cited in “Anthropic's Capacity Pinch Cracks The Door For OpenAI”](https://www.bloomberg.com/opinion/articles/2026-05-07/anthropic-s-capacity-pinch-cracks-the-door-for-openai) |
 | **VentureBeat** | [When Your AI Browser Becomes Your Enemy](https://venturebeat.com/security/when-your-ai-browser-becomes-your-enemy-the-comet-security-disaster) |
